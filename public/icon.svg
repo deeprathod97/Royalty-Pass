@@ -1,0 +1,7 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#1e293b"/>
+  <path d="M256 128L368 192V320L256 384L144 320V192L256 128Z" stroke="#60a5fa" stroke-width="12" fill="none"/>
+  <path d="M256 160L336 208V304L256 352L176 304V208L256 160Z" fill="#60a5fa"/>
+  <rect x="196" y="240" width="120" height="32" fill="#1e293b" rx="4"/>
+  <text x="256" y="264" font-family="Arial" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">RP</text>
+</svg>
